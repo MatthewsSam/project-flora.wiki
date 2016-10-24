@@ -19,3 +19,11 @@ This might not be the best folder structure it's based on the SuperTuxKart proje
 * /worlds All levels and the player scene
 
 We must keep all art related stuff in the art/ folder to be sure we can separate the art folder later if needed
+
+## How to export your asset from blender
+
+1. Create a folder in /art/media/category_of_your_asset/name_of_your_asset
+2. Create your object in blender
+3. Texture it, put the texture in /art/assets/category_of_your_asset/
+4. Export the scene and select the following tags in the blender exporter:
+4.0
