@@ -26,4 +26,13 @@ We must keep all art related stuff in the art/ folder to be sure we can separate
 2. Create your object in blender
 3. Texture it, put the texture in /art/assets/category_of_your_asset/
 4. Export the scene and select the following tags in the blender exporter:
-4.0
+* Apply Modifiers
+* Tangent Array
+* Triangulate
+* /!\ Uncheck copy images
+5. Export the .dae in the same folder as the blend folder
+6. In godot select Import a scene
+7. You can uncheck import animation if your asset doesn't have an animation it will prevent to create a useless animation player
+8. The import folder should use the same path as the exported DAE except in /art/assets instead of /art/media
+* For instance if your .DAE is in /art/media/nature/tree/tree.dae the imported directory should be in /art/assets/nature/tree/
+
