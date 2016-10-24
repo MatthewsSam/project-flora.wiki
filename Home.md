@@ -36,3 +36,10 @@ We must keep all art related stuff in the art/ folder to be sure we can separate
 8. The import folder should use the same path as the exported DAE except in /art/assets instead of /art/media
 * For instance if your .DAE is in /art/media/nature/tree/tree.dae the imported directory should be in /art/assets/nature/tree/
 
+We will see how to apply a material
+
+## Applying a material to your object
+
+1. You can create a material for your object. In 99.9% of the case a fixed standard material is fine. Shader materials should be used only for specific visual effects like fire, or water
+2. You **MUST** save your material in /art/assets/material/category_of_your_object. It will allows to reuse easily materials and it can improve performances. You can have two similar objects who share the same material. It also allows to reimport an asset without loosing the material.
+
