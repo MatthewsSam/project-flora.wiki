@@ -42,4 +42,4 @@ We will see how to apply a material
 
 1. You can create a material for your object. In 99.9% of the case a fixed standard material is fine. Shader materials should be used only for specific visual effects like fire, or water
 2. You **MUST** save your material in /art/assets/material/category_of_your_object. It will allows to reuse easily materials and it can improve performances. You can have two similar objects who share the same material. It also allows to reimport an asset without loosing the material.
-
+3. All textures **MUST** have the following flags enabled: Mipmap, Filter, Anisotropic
