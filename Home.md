@@ -11,6 +11,8 @@ Before contributing you must familiarize yourself with the project. Be sure that
 
 ## Folder Structure
 
+This might not be the best folder structure it's based on the SuperTuxKart project.
+
 * /art/assets All assets, textures 3D objects, gui icons, etc
 * /art/media All .blend and sources for art (things that aren't essential to the game but must be there in case we have to re export it)
 * /scripts All scripts (gd scripts)
